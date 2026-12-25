@@ -90,7 +90,9 @@ const DIST_DIR = path.join(__dirname, 'dist/client')
 app.use(express.static(DIST_DIR))
 
 const PORT = process.env.PORT || 3000
-
-app.listen(PORT, () => {
-  console.log(`Server listening on http://localhost:${PORT}`)
+// app.listen(PORT, () => {
+//   console.log(`Server listening on http://localhost:${PORT}`)
+// })
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Server running on port ${PORT}`)
 })
